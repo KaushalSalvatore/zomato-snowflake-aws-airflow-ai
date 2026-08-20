@@ -148,6 +148,10 @@ activemq-data/
 *.sage.py
 
 # Environments
+zomato_venv/
+data/
+.zomato_venv
+.data
 .env
 .envrc
 .venv
@@ -156,6 +160,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+
 
 # Spyder project settings
 .spyderproject
